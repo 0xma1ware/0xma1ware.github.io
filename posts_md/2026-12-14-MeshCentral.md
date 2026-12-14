@@ -556,8 +556,6 @@ Expected output:
 
 Thanks to Simon for the quick and helpful responses. Thank you to Rambomst for creating a PR. Overall, MeshCentral was a very fun project to hunt bugs in. The team was quick to respond despite the backlog they were in and the issue was patched.
 
-## References
-
 [^1]: https://cwe.mitre.org/data/definitions/307.html
 [^2]: https://cwe.mitre.org/data/definitions/308.html
 [^3]: https://cwe.mitre.org/data/definitions/799.html
